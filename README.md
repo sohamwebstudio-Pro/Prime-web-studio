@@ -18,7 +18,7 @@ Email links with a pre-filled subject and message.
 Phone-call links.
 Mobile tap-highlight suppression while retaining normal keyboard focus behavior.
 Contact details currently in the HTML
-WhatsApp / phone: +91 90839 46648
+WhatsApp / phone: +919083946648
 Email: sohamwebstudio@gmail.com
 How to open the website
 Download Prime_Web_Studio_Version_007_CONTACT.html.
